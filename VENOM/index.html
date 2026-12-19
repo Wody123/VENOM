@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VENOM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+<canvas id="stage"></canvas>
+<div id="hurt"></div>
+
+<div id="menu" class="screen">
+  <h1 class="title">VENOM</h1>
+  <button id="start" class="btn">START GAME</button>
+  <div class="keys">MOUSE: MOVE &nbsp;·&nbsp; CLICK / SPACE: VENOM &nbsp;·&nbsp; P: PAUSE</div>
+</div>
+
+<div id="end" class="screen dim" hidden>
+  <h2 id="end-title"></h2>
+  <p id="end-sub"></p>
+  <button id="retry" class="btn">PLAY AGAIN</button>
+</div>
+
+<div id="pause" class="screen dim" hidden>
+  <h2>PAUSED</h2>
+  <p>PRESS P OR ESC TO RESUME</p>
+</div>
+
+<div class="hud">
+  <div class="tl">
+    <div class="portrait">
+      <svg width="56" height="56" viewBox="0 0 80 64" fill="none" stroke="#b8ff70" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M10 42 C18 30 32 22 48 24 C58 25 68 30 74 38 C64 38 56 42 48 46 C36 50 20 50 10 42 Z" fill="rgba(184,255,112,0.12)"/>
+        <path d="M30 26 L16 12 M38 24 L28 8 M46 24 L42 6"/>
+        <path d="M50 34 L72 38"/>
+        <circle cx="50" cy="32" r="2.6" fill="#d8ff6a" stroke="none"/>
+      </svg>
+    </div>
+    <div class="hpcol">
+      <div class="hpbar"><div class="in"><div id="hp-fill"></div></div></div>
+      <div class="pips" id="pips"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+
+  <div class="tr">
+    <div><div class="big"><span class="gem">◈</span>Eliminate the Void Creatures</div><div class="sub" id="kills">0 / 10</div></div>
+    <div class="sep"></div>
+    <div><div class="big">Stage 1</div><div class="sub"><span id="clock">00:00</span></div></div>
+  </div>
+
+  <div class="bl">
+    <div class="vicon">
+      <svg width="38" height="38" viewBox="0 0 64 64" fill="none" stroke="#b8ff70" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+        <circle cx="32" cy="32" r="22" stroke-opacity="0.45"/>
+        <path d="M20 46 L44 18 L42 34 L50 32 L26 52 L29 38 Z" fill="rgba(184,255,112,0.25)"/>
+      </svg>
+    </div>
+    <div>
+      <div id="vpips"><i></i><i></i><i></i><i></i></div>
+      <div class="vlabel">Venom<small>(Click)</small></div>
+    </div>
+  </div>
+
+  <div class="br"><canvas id="mini" width="150" height="150"></canvas></div>
+</div>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
