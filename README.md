@@ -14,4 +14,5 @@ Spit venom: left click or spacebar
 Pause: P or Esc
 
 <img width="1908" height="971" alt="screenshot-2026-12-20-011427" src="https://github.com/user-attachments/assets/f167ec73-c885-4a2f-a2d9-acb5568dafe2" />
-<img width="1908" height="971" alt="screenshot-2026-12-20-011427" src="https://github.com/user-attachments/assets/0f052331-aebe-4ca2-8ad2-0c4144c9e243" />
+<img width="1817" height="907" alt="Screenshot 2026-12-21 224804" src="https://github.com/user-attachments/assets/ee6ab370-d8d6-49ed-b0b0-befd28757a56" />
+
