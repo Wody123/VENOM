@@ -5,10 +5,13 @@ A browser game I made with HTML canvas and JavaScript. You control a glowing ser
 Play it here:
 (https://wody123.github.io/VENOM/VENOM/)
 
+You don't need to install anything to play—just open the live link in your browser and start playing. If you want to run it on your own computer, download or clone the repo, open the folder, and double-click (index.html))
+https://github.com/Wody123/VENOM.git
+
 Controls:
 Move: mouse
 Spit venom: left click or spacebar
 Pause: P or Esc
 
-Running it locally:
-Open index.html with Live Server in VS Code (double clicking won't work because of JS modules).
+<img width="1908" height="971" alt="screenshot-2026-12-20-011427" src="https://github.com/user-attachments/assets/f167ec73-c885-4a2f-a2d9-acb5568dafe2" />
+<img width="1908" height="971" alt="screenshot-2026-12-20-011427" src="https://github.com/user-attachments/assets/0f052331-aebe-4ca2-8ad2-0c4144c9e243" />
