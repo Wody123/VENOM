@@ -6,7 +6,12 @@ Play it here:
 (https://wody123.github.io/VENOM/VENOM/)
 
 You don't need to install anything to play—just open the live link in your browser and start playing. If you want to run it on your own computer, download or clone the repo, open the folder, and double-click (index.html))
-https://github.com/Wody123/VENOM.git
+https://github.com/Wody123/VENOM.git 
+or 
+Run Locally
+ Clone this repository:
+   ```bash
+   git clone [https://github.com/Wody123/VENOM.git](https://github.com/Wody123/VENOM.git)
 
 
 wHAT IT DOES
