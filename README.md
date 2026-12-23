@@ -1,5 +1,4 @@
 VENOM Game
-
 A browser game I made with HTML canvas and JavaScript. You control a glowing serpent with your mouse in a cave, dodge attacks from the Void Devourer boss and wraiths, grab health shards, and spit venom to clear the stage.
 
 Play it here:
@@ -18,12 +17,14 @@ HOW TO PLAY
 
 In VENOM, you control a glowing serpent with your cursor inside an underground cave, firing venom at incoming waves of enemies and dodging attacks. As you survive longer, you face off against the main boss, the Void Devourer. The game includes a start screen, pause menu (`P` or `Esc`), live HUD tracking, and quick game-over/retry screens so you can jump right back in.
 
-Controls:
+CONTROLS
+
 Move: mouse
 Spit venom: left click or spacebar
 Pause: P or Esc
 
-Why i made it
+WHY I MADE IT
+
 I wanted to build a complete browser arcade game from scratch using HTML5 Canvas, CSS, and vanilla JavaScript. A big goal was keeping the project organized by splitting the logic into separate modules (`game.js`, `renderer.js`, `serpent.js`, `sprites.js`, `hud.js`, and `config.js`) instead of putting everything in one giant file.
 
 
