@@ -11,7 +11,7 @@ or
 Run Locally
  Clone this repository:
 ```bash
-git clone [https://github.com/Wody123/VENOM.git](https://github.com/Wody123/VENOM.git)
+git clone https://github.com/Wody123/VENOM.git
 ```
 
 HOW TO PLAY
